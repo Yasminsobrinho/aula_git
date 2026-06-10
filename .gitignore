@@ -1,0 +1,8 @@
+# ignorar arquivos com a extensão tmp
+*.tmp
+
+# ignorar todo conteúdo da pasta imagens
+imagens/
+
+# ignorar o arquivo tem.txt
+temp.txt
